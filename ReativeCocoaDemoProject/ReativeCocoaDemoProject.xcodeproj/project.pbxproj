@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		71ADCA892E924F3900A9BBF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71ADCA652E924F3700A9BBF6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71ADCA6C2E924F3700A9BBF6;
+			remoteInfo = ReativeCocoaDemoProject;
+		};
+		71ADCA932E924F3900A9BBF6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 71ADCA652E924F3700A9BBF6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71ADCA6C2E924F3700A9BBF6;
+			remoteInfo = ReativeCocoaDemoProject;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		71ADCA6D2E924F3700A9BBF6 /* ReativeCocoaDemoProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReativeCocoaDemoProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71ADCA882E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReativeCocoaDemoProjectTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		71ADCA922E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReativeCocoaDemoProjectUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		71ADCA9A2E924F3900A9BBF6 /* Exceptions for "ReativeCocoaDemoProject" folder in "ReativeCocoaDemoProject" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 71ADCA6C2E924F3700A9BBF6 /* ReativeCocoaDemoProject */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		71ADCA6F2E924F3700A9BBF6 /* ReativeCocoaDemoProject */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				71ADCA9A2E924F3900A9BBF6 /* Exceptions for "ReativeCocoaDemoProject" folder in "ReativeCocoaDemoProject" target */,
+			);
+			path = ReativeCocoaDemoProject;
+			sourceTree = "<group>";
+		};
+		71ADCA8B2E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ReativeCocoaDemoProjectTests;
+			sourceTree = "<group>";
+		};
+		71ADCA952E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ReativeCocoaDemoProjectUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		71ADCA6A2E924F3700A9BBF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA852E924F3900A9BBF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA8F2E924F3900A9BBF6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		71ADCA642E924F3700A9BBF6 = {
+			isa = PBXGroup;
+			children = (
+				71ADCA6F2E924F3700A9BBF6 /* ReativeCocoaDemoProject */,
+				71ADCA8B2E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests */,
+				71ADCA952E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests */,
+				71ADCA6E2E924F3700A9BBF6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		71ADCA6E2E924F3700A9BBF6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				71ADCA6D2E924F3700A9BBF6 /* ReativeCocoaDemoProject.app */,
+				71ADCA882E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests.xctest */,
+				71ADCA922E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		71ADCA6C2E924F3700A9BBF6 /* ReativeCocoaDemoProject */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71ADCA9B2E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProject" */;
+			buildPhases = (
+				71ADCA692E924F3700A9BBF6 /* Sources */,
+				71ADCA6A2E924F3700A9BBF6 /* Frameworks */,
+				71ADCA6B2E924F3700A9BBF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				71ADCA6F2E924F3700A9BBF6 /* ReativeCocoaDemoProject */,
+			);
+			name = ReativeCocoaDemoProject;
+			packageProductDependencies = (
+			);
+			productName = ReativeCocoaDemoProject;
+			productReference = 71ADCA6D2E924F3700A9BBF6 /* ReativeCocoaDemoProject.app */;
+			productType = "com.apple.product-type.application";
+		};
+		71ADCA872E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71ADCAA02E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProjectTests" */;
+			buildPhases = (
+				71ADCA842E924F3900A9BBF6 /* Sources */,
+				71ADCA852E924F3900A9BBF6 /* Frameworks */,
+				71ADCA862E924F3900A9BBF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71ADCA8A2E924F3900A9BBF6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				71ADCA8B2E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests */,
+			);
+			name = ReativeCocoaDemoProjectTests;
+			packageProductDependencies = (
+			);
+			productName = ReativeCocoaDemoProjectTests;
+			productReference = 71ADCA882E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		71ADCA912E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 71ADCAA32E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProjectUITests" */;
+			buildPhases = (
+				71ADCA8E2E924F3900A9BBF6 /* Sources */,
+				71ADCA8F2E924F3900A9BBF6 /* Frameworks */,
+				71ADCA902E924F3900A9BBF6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				71ADCA942E924F3900A9BBF6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				71ADCA952E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests */,
+			);
+			name = ReativeCocoaDemoProjectUITests;
+			packageProductDependencies = (
+			);
+			productName = ReativeCocoaDemoProjectUITests;
+			productReference = 71ADCA922E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		71ADCA652E924F3700A9BBF6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					71ADCA6C2E924F3700A9BBF6 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					71ADCA872E924F3900A9BBF6 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 71ADCA6C2E924F3700A9BBF6;
+					};
+					71ADCA912E924F3900A9BBF6 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 71ADCA6C2E924F3700A9BBF6;
+					};
+				};
+			};
+			buildConfigurationList = 71ADCA682E924F3700A9BBF6 /* Build configuration list for PBXProject "ReativeCocoaDemoProject" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 71ADCA642E924F3700A9BBF6;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 71ADCA6E2E924F3700A9BBF6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71ADCA6C2E924F3700A9BBF6 /* ReativeCocoaDemoProject */,
+				71ADCA872E924F3900A9BBF6 /* ReativeCocoaDemoProjectTests */,
+				71ADCA912E924F3900A9BBF6 /* ReativeCocoaDemoProjectUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71ADCA6B2E924F3700A9BBF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA862E924F3900A9BBF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA902E924F3900A9BBF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		71ADCA692E924F3700A9BBF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA842E924F3900A9BBF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71ADCA8E2E924F3900A9BBF6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		71ADCA8A2E924F3900A9BBF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71ADCA6C2E924F3700A9BBF6 /* ReativeCocoaDemoProject */;
+			targetProxy = 71ADCA892E924F3900A9BBF6 /* PBXContainerItemProxy */;
+		};
+		71ADCA942E924F3900A9BBF6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71ADCA6C2E924F3700A9BBF6 /* ReativeCocoaDemoProject */;
+			targetProxy = 71ADCA932E924F3900A9BBF6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		71ADCA9C2E924F3900A9BBF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReativeCocoaDemoProject/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		71ADCA9D2E924F3900A9BBF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ReativeCocoaDemoProject/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProject;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		71ADCA9E2E924F3900A9BBF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		71ADCA9F2E924F3900A9BBF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		71ADCAA12E924F3900A9BBF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReativeCocoaDemoProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ReativeCocoaDemoProject";
+			};
+			name = Debug;
+		};
+		71ADCAA22E924F3900A9BBF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProjectTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ReativeCocoaDemoProject.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ReativeCocoaDemoProject";
+			};
+			name = Release;
+		};
+		71ADCAA42E924F3900A9BBF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReativeCocoaDemoProject;
+			};
+			name = Debug;
+		};
+		71ADCAA52E924F3900A9BBF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = summer.ReativeCocoaDemoProjectUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ReativeCocoaDemoProject;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71ADCA682E924F3700A9BBF6 /* Build configuration list for PBXProject "ReativeCocoaDemoProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71ADCA9E2E924F3900A9BBF6 /* Debug */,
+				71ADCA9F2E924F3900A9BBF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71ADCA9B2E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProject" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71ADCA9C2E924F3900A9BBF6 /* Debug */,
+				71ADCA9D2E924F3900A9BBF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71ADCAA02E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProjectTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71ADCAA12E924F3900A9BBF6 /* Debug */,
+				71ADCAA22E924F3900A9BBF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		71ADCAA32E924F3900A9BBF6 /* Build configuration list for PBXNativeTarget "ReativeCocoaDemoProjectUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71ADCAA42E924F3900A9BBF6 /* Debug */,
+				71ADCAA52E924F3900A9BBF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 71ADCA652E924F3700A9BBF6 /* Project object */;
+}
